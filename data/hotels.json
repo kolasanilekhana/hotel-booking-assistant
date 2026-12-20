@@ -1,0 +1,12 @@
+[{"name":"Deccan Grand","city":"hyderabad","price":9500,"rating":4.6},
+{"name":"Charminar Inn","city":"hyderabad","price":2800,"rating":3.9},
+{"name":"Hitech Suites","city":"hyderabad","price":5200,"rating":4.3},
+{"name":"Krishna Riverside","city":"vijayawada","price":4200,"rating":4.2},
+{"name":"Benz Circle Stay","city":"vijayawada","price":2500,"rating":3.8},
+{"name":"Kanaka Durga Palace","city":"vijayawada","price":6800,"rating":4.5},
+{"name":"Calangute Beach Resort","city":"goa","price":11000,"rating":4.7},
+{"name":"Palolem Huts","city":"goa","price":3200,"rating":4.0},
+{"name":"Panjim Heritage","city":"goa","price":5800,"rating":4.4},
+{"name":"Marine Drive Hotel","city":"mumbai","price":12500,"rating":4.6},
+{"name":"Andheri Budget Inn","city":"mumbai","price":2900,"rating":3.7},
+{"name":"Bandra Boutique","city":"mumbai","price":7400,"rating":4.4}]
